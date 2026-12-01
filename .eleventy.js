@@ -16,6 +16,7 @@ const STATIC_PATHS = [
   "404.html",
   "robots.txt",
   "llms.txt",
+  "google7bfcc1dea6108062.html",
   "assets",
   "about",
   "booked",
