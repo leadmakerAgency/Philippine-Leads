@@ -1,7 +1,7 @@
 ---
 title: "What Do Virtual Assistants Do? Tasks, Types and Skills"
 slug: "what-do-virtual-assistants-do"
-date: "2026-12-27T18:02:43+00:00"
+date: "2026-12-27T18:03:20+00:00"
 draft: false
 excerpt: "What do virtual assistants do? See the daily tasks, main types, key skills and what to hand over first, written for Philippine business owners."
 featured_image: "/media/what-do-virtual-assistants-do.jpg"
@@ -58,7 +58,7 @@ Pulling weekly numbers into one page, so you can see sales, inquiries and overdu
 
 ## What are the main types of virtual assistants?
 
-Knowing the types of virtual assistants helps you write a clear job post and avoid paying a specialist rate for general work.
+Knowing the [types of virtual assistants](https://www.philippineleads.com/blog/types-of-virtual-assistants/) helps you write a clear job post and avoid paying a specialist rate for general work.
 
 - **General or administrative VA.** Handles email, scheduling, documents and data entry. The best first hire for most owners.
 - **Executive VA.** Supports one senior person, protects their time and makes small decisions for them. Needs more experience.
