@@ -1,7 +1,7 @@
 ---
 title: "Interview Questions for Virtual Assistants: 35 to Ask Before You Hire"
 slug: "interview-questions-for-virtual-assistants"
-date: "2026-12-28T19:47:48+00:00"
+date: "2026-12-28T19:48:24+00:00"
 draft: false
 excerpt: "35 interview questions for virtual assistants, with what a good answer sounds like, a scorecard, a paid test and what not to ask in the Philippines."
 featured_image: "/media/interview-questions-for-virtual-assistants.jpg"
@@ -143,7 +143,7 @@ Read the task list, test your camera, microphone and backup connection, and prep
 
 ### What skills should I check when hiring a virtual assistant?
 
-Clear writing, organisation, attention to detail, comfort with common tools, and good judgement about when to ask. Test the first three, because most people claim them.
+Clear writing, organisation, attention to detail, comfort with common tools, and good judgement about when to ask. Test the first three, because most people claim them. See our list of [15 virtual assistant skills](https://www.philippineleads.com/blog/virtual-assistant-skills/) with a quick test for each.
 
 ### Should I interview virtual assistants by video or by chat?
 
