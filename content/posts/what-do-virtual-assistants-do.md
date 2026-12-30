@@ -71,7 +71,7 @@ Knowing the [types of virtual assistants](https://www.philippineleads.com/blog/t
 
 ## What skills should a virtual assistant have?
 
-Tools can be taught in a week. These virtual assistant skills are harder to teach, so test for them first:
+Tools can be taught in a week. These [virtual assistant skills](https://www.philippineleads.com/blog/virtual-assistant-skills/) are harder to teach, so test for them first:
 
 - **Clear written communication** in English, and in Filipino or your customers' language if they need it.
 - **Organisation.** They can manage many small tasks without being chased.
